@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="bg" class="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Около</title>
+<meta name="description" content="Дреха от Около с размери, цветове и цена.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f6f4f3">
+<meta property="og:title" content="Около"><meta property="og:description" content="Дреха от Около с размери, цветове и цена."><meta property="og:type" content="website"><meta property="og:url" content="https://antonioburgov.github.io/okolo-shop/"><meta property="og:image" content="https://antonioburgov.github.io/okolo-shop/assets/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-tight-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js','covered')</script>
+<link rel="stylesheet" href="assets/css/site.css">
+<script type="module" src="assets/js/app.js"></script>
+<script type="module" src="assets/js/product.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Към съдържанието</a>
+<header class="top" id="top">
+  <nav aria-label="Основна">
+    <button class="top-link" id="menu-btn" aria-expanded="false" aria-controls="menu">Колекции <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></button>
+    <a class="logo" href="./" aria-label="Около, начало">ОКОЛО</a>
+    <span class="top-right"><button class="icon" id="orders-btn" aria-label="Моите поръчки"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c.6-4 3.3-6 7-6s6.4 2 7 6"/></svg></button><button class="icon" id="bag-btn" aria-label="Количка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4z"/><path d="M8.5 10V7a3.5 3.5 0 0 1 7 0v3"/></svg><i id="bag-count" hidden></i></button></span>
+  </nav>
+  <div class="menu" id="menu" inert>
+    <ul class="menu-looks"><li><a href="produkt.html?id=k1"><img src="assets/img/look-1-blue-m.webp" alt="" loading="lazy"><span>Черно и деним</span></a></li><li><a href="produkt.html?id=k2"><img src="assets/img/look-2-magenta-m.webp" alt="" loading="lazy"><span>Магента и карго</span></a></li><li><a href="produkt.html?id=k3"><img src="assets/img/look-3-olive-m.webp" alt="" loading="lazy"><span>Маслина и бяло</span></a></li><li><a href="produkt.html?id=k4"><img src="assets/img/look-4-camel-m.webp" alt="" loading="lazy"><span>Камел до коляното</span></a></li><li><a href="produkt.html?id=k5"><img src="assets/img/look-5-rust-m.webp" alt="" loading="lazy"><span>Ръжда и индиго</span></a></li><li><a href="produkt.html?id=k6"><img src="assets/img/look-6-brown-m.webp" alt="" loading="lazy"><span>Кожа и черен деним</span></a></li></ul>
+    <ul class="menu-cats"><li><a href="magazin.html">Всички дрехи</a></li><li><a href="magazin.html#yaketa">Якета и палта</a></li><li><a href="magazin.html#gornishta">Горнища</a></li><li><a href="magazin.html#dolnishta">Панталони и поли</a></li><li><a href="magazin.html#obuvki">Обувки</a></li><li><a href="magazin.html#aksesoari">Аксесоари</a></li></ul>
+  </div>
+</header>
+<main id="main">
+<div id="product" class="product"></div>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-logo">ОКОЛО</p>
+    <ul><li><a href="magazin.html">Всички дрехи</a></li><li><a href="./#kolekciya">Нова колекция</a></li><li><a href="dostavka.html">Доставка и връщане</a></li></ul>
+    <p class="foot-note">hello@okolo.example<br>Демо магазин от Elunex. Марката, хората и дрехите са измислени, поръчки не се изпращат.</p>
+  </div>
+</footer>
+<dialog class="panel sheet" id="sheet" aria-label="Избор на размер"><div class="scrim"></div><div class="card" tabindex="-1" autofocus></div></dialog>
+<dialog class="panel cart" id="cart" aria-label="Количка"><div class="scrim"></div><div class="card" tabindex="-1" autofocus></div></dialog>
+<p class="unseen" id="say" aria-live="polite"></p>
+</body>
+</html>
