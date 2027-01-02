@@ -5,7 +5,7 @@ import { swipe } from './motion.js';
 const q = new URLSearchParams(location.search), p = find(q.get('id')), root = $('#product');
 if (!p) root.innerHTML = '<div class="empty"><h1>Няма такава дреха</h1><a class="btn" href="magazin.html">Всички дрехи</a></div>';
 else {
-  const l = p.set ? p : LOOKS[p.look - 1], spot = !p.set && l.dots.find((d) => d[0] === p.id), c = chooser(p, q.get('cvyat')); document.title = `${p.name} · Около`;
+  const l = p.set ? p : LOOKS[p.look - 1], spot = !p.set && l.dots.find((d) => d[0] === p.id), c = chooser(p, q.get('cvyat')); document.title = `${p.name} | Около`;
   // a view is a picture plus how close it is looked at: z = zoom, x/y = the point in the middle, in % of the picture
   const worn = (k) => p.set ? pic(p, k) : pic(l, l.colors.some((x) => x.key === k) ? k : ''), wornOk = (k) => p.set || k === p.colors[0].key || l.colors.some((x) => x.key === k);
   const views = (k) => p.set ? [{ s: pic(p, k), t: 'целият комплект' }, { s: pic(p, k), z: 2.1, y: 22, t: 'отблизо горе' }, { s: pic(p, k), z: 2.1, y: 80, t: 'отблизо долу' }, ...l.dots.slice(0, 2).map(([id]) => ({ s: pic(find(id), find(id).colors.some((x) => x.key === k) ? k : ''), item: 1, t: find(id).name }))]

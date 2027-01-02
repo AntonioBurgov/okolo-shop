@@ -102,7 +102,7 @@ const D = {
 "Доставката е 4,50 €. Над 100,00 € е безплатна.":"Delivery costs €4.50. Free over €100.00.",
 "Размери":"Sizes",
 "Дрехите са с обичайна мъжка и дамска номерация. Ако си между два размера, вземи по-малкия за прилепнало и по-големия за свободно.":"The clothes come in standard men’s and women’s sizes. If you’re between two, take the smaller for a close fit and the bigger for a loose one.",
-"Имаш 14 дни да върнеш дреха с етикета. Парите се връщат по начина, по който си платил.":"You have 14 days to return an item with its tag. We refund you the way you paid.",
+"Имаш 14 дни да върнеш дреха с етикета. Парите се връщат по същия път, по който е минало плащането.":"You have 14 days to return an item with its tag. The refund goes back the way the payment came.",
 "Комплектът може да се върне и на части. Тогава отстъпката от 10% се изважда от сумата.":"You can also return part of an outfit. Then the 10% discount is taken off the refund.",
 "Това е демо магазин. Условията са примерни.":"This is a demo shop. The terms are examples.",
 "Якета, горнища, панталони, обувки и аксесоари от шестте комплекта на Около.":"Jackets, tops, trousers, shoes and accessories from the six Okolo outfits.",
@@ -215,6 +215,13 @@ const D = {
 "Добави {}":"Add {}",
 "Целият комплект за {}":"The whole outfit for {}",
 "{} цвята":"{} colours",
+"Дрехи по комплекти, от глава до пети | Около":"Clothes by the outfit, head to toe | Okolo",
+"Якета, панталони, обувки и аксесоари | Около":"Jackets, trousers, shoes and accessories | Okolo",
+"Поръчка | Около":"Order | Okolo",
+"Доставка и връщане | Около":"Delivery and returns | Okolo",
+"Доставка за 4,50 € до два работни дни, безплатна над 100 €. Дреха с етикета се връща до 14 дни.":"Delivery costs €4.50, takes up to two working days and is free over €100. Items with the tag can be returned within 14 days.",
+"{} | Около":"{} | Okolo",
+"Парите се връщат по същия път, по който е минало плащането.":"We refund you the way the order was paid.",
 "януари":"January",
 "февруари":"February",
 "март":"March",
@@ -286,7 +293,8 @@ const D = {
 "· Около":"· Okolo",
 "Добави":"Add",
 "Целият комплект за":"The whole outfit for",
-"цвята":"colours"
+"цвята":"colours",
+"| Около":"| Okolo"
 };
 const html = document.documentElement, q = new URLSearchParams(location.search), want = q.get('lang');
 const read = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
