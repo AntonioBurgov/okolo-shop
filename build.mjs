@@ -10,7 +10,7 @@ const I = {
 const page = (file, title, desc, main, { cls = '', js } = {}) => fs.writeFileSync(new URL(file, import.meta.url), `<!doctype html>
 <html lang="bg" class="${cls}">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><script src="assets/js/lang.js?v=1"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${title}</title>
 <meta name="description" content="${desc}">
